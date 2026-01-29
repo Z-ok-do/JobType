@@ -1,0 +1,141 @@
+.body{
+    background-color: rgb(196, 189, 189);
+    box-sizing: border-box;
+
+}
+.links{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+   list-style: none;
+    
+
+}
+.menu{
+    font-family: 'Poppins';
+    text-decoration: none;
+  
+}
+.letitre{
+    font-family: 'Poppins';
+  color: #222;
+  font-size: x-large;
+  display: block;
+  text-align: center;
+  
+}
+.hilighter{
+    color:  #007BFF;
+    display: block;
+    text-align: center;
+}
+.informations{
+    font-size: medium;
+    
+}
+.choose-pick{
+    display: flex;
+flex:1;
+background-color: #fff;
+transition: transform  0.3s ease;
+color: #007BFF;
+border-radius: 10px;
+ display: flex; 
+    padding: 40px;
+    justify-content: center;
+    gap: 20px;
+
+
+}
+.choice-card {
+    flex: 1;
+    background: #fff;
+        padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    font-family: 'Poppins';
+}
+
+
+.choice-card:hover{
+     transform: translateY(-10px);
+}
+#am-employer{
+color: #222;
+}
+#am-seeker{
+    color: #222;
+}
+.seeker-jobs{
+text-decoration: none;
+font-weight: bold;
+color: #007BFF;
+}
+.offer-jobs{
+text-decoration: none;
+font-weight: bold;
+color: #007BFF;
+}
+.success{
+background-color: #dedfde;
+    padding: 12px 30px;
+    border-radius: 5px;
+    margin-top: 25%;
+    color: #000000;
+    font-size: medium;
+    font-weight: bold;
+     text-decoration: none;
+}
+.get-started{
+       background-color: #007BFF;
+    padding: 12px 30px;
+    border-radius: 5px;
+    margin-top: 25%;
+    color: #fff;
+    font-size: medium;
+    font-weight: bold;
+     text-decoration: none;
+}
+.thechoice{
+    margin-top: 5%;
+
+}
+.review{
+    background-color: #f9f9f9;
+    padding: 80px 5%;
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+   
+} 
+.vid{
+    width: 75%;
+    border-radius: 20px;
+}
+.review-text{
+    font-family: 'Poppins';
+    font-size: medium;
+}
+.stars{
+color: #fcc200;
+font-size: 28px;
+
+}
+.siter{
+    font-size: large;
+    font-family: 'Poppins';
+}
+.justcopy{
+    
+    text-align: center;
+    font-family: 'Poppins';
+
+}
+
+    footer{
+        background-color: #222;
+    color: #fff;
+    margin-top: 60px;
+    padding: 40px 0;
+    }

@@ -1,0 +1,118 @@
+body{
+    box-sizing: border-box;
+ width: 100%;
+}
+.jobs{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    list-style: none;
+
+}
+.split-screen{
+    display: flex;
+    margin: 0 auto;
+     gap: 0px;
+     
+
+
+    
+   
+}
+.left-side,.right-side{
+  width: 700px;
+padding:0 20px;
+  border: 1px solid black;
+
+
+  
+}
+.info{
+display: flex;
+flex-direction: column;
+font-family: 'Poppins';
+
+
+}
+.employeeregisters,.seekerregisters{
+    display: flex;
+    flex-direction: row;
+}
+.consigne1{
+    font-family: 'Poppins';
+}
+.consigne2{
+    font-family: 'Poppins';
+}
+.consigne3{
+    font-family: 'Poppins';
+}
+.consigne4{
+    font-family: 'Poppins';
+}
+.confirmit{
+    text-decoration: none;
+    font-family: 'Poppins';
+    color: #fff;
+
+    background-color: #007bff;
+        width: 20%;
+    margin-right: 35%;
+    margin-left: 35%;
+    margin-top: 3%;
+    text-align: center;
+}
+.confirmit:hover{
+    background-color: #51ff00;
+    color: #fff;
+}
+.jobs{
+    font-family: 'Poppins';
+  background-color:#007BFF;
+  height: 50px;
+  
+    
+}
+.mine{
+    text-decoration: none;
+    color: #fff;
+    
+    font-size: 18px;
+}
+.header-text{
+    font-family: 'Poppins';
+   align-items: center;
+   padding: 20px;
+   
+   font-size: 17px;
+}
+.tocheck{
+    font-family: 'Poppins';
+    font-weight: normal;
+     margin-left: 40%;
+   margin-right: 40%;
+   bottom: 2%;
+   top: 2%;
+}
+.cocophanto{
+    font-size: 19px;
+  align-items: center;
+  
+ 
+}
+#areyouachick{
+    font-family: 'Poppins';
+    font-size: x-large;
+    font-weight: bolder;
+    color: #007BFF;
+    text-align: center;
+}
+.cocophanto{
+    font-family: 'Poppins';
+    font-size: x-large;
+    font-weight: bolder;
+    color: #222;
+    text-align: center;
+}
+
+    
